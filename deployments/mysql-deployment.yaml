@@ -45,9 +45,9 @@ spec:
 apiVersion: apps/v1
 kind: Deployment                    # Type of the kubernetes resource
 metadata:
-  name: makangowhere-mysql           # Name of the deployment
+  name: polling-app-mysql           # Name of the deployment
   labels:                           # Labels applied to this deployment
-    app: makangowhere
+    app: polling-app
 spec:
   selector:
     matchLabels:                    # This deployment applies to the Pods matching the specified labels

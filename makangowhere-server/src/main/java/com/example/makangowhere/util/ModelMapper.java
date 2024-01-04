@@ -21,7 +21,7 @@ public class ModelMapper {
         pollResponse.setExpirationDateTime(poll.getExpirationDateTime());
         Instant now = Instant.now();
         pollResponse.setExpired(poll.getExpirationDateTime().isBefore(now));
-        pollResponse.setShareLink("http://localhost:3000/poll/" + poll.getId().toString());
+        pollResponse.setShareLink("http://localhost:3000/poll/" + String.valueOf(poll.getId()));
 
         List<ChoiceResponse> choiceResponses = poll.getChoices().stream().map(choice -> {
             ChoiceResponse choiceResponse = new ChoiceResponse();
