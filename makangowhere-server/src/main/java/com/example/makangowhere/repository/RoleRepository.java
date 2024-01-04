@@ -2,6 +2,7 @@ package com.example.makangowhere.repository;
 
 import com.example.makangowhere.model.Role;
 import com.example.makangowhere.model.RoleName;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

@@ -1,6 +1,7 @@
 package com.example.makangowhere.repository;
 
 import com.example.makangowhere.model.User;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
